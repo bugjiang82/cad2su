@@ -1,0 +1,32 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local runtime workspace & client drawings (NEVER commit private CAD drawings or local results)
+input/
+data/
+jobs/
+results/
+reports/
+logs/
+*.dwg
+*.dxf
+*.skp
+*.skb
+*.docx
+*.pdf
+
+# Local project-specific scripts containing client project names
+scripts/generate_12_manifest.py
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

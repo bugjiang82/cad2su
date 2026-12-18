@@ -1,0 +1,12 @@
+{
+  "name": "cad2su",
+  "displayName": "CAD2SU 建筑图纸转 SketchUp",
+  "version": "0.2.0",
+  "description": "将建筑 CAD（DWG/DXF 平面、立面、剖面）自动转档、全量解析、二维防漏审计并驱动任意 SketchUp 2022+ 精确建模与回读核验。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "先对 input 目录下的 CAD 图纸做全量体检和视图分析",
+    "自动提取当前图纸的建筑信息清单并跑二维叠加防漏审计",
+    "按阶段把已确认的建筑信息清单建到 SketchUp 并输出回读核验报告"
+  ]
+}

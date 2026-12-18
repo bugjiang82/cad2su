@@ -1,0 +1,27 @@
+{
+  "default_units": "mm",
+  "dimension_mismatch_tolerance_mm": 2.0,
+  "readback_position_tolerance_mm": 2.0,
+  "readback_size_tolerance_mm": 2.0,
+  "view_keywords": {
+    "plan": ["平面", "一层", "二层", "标准层", "屋顶平面", "PLAN", "FLOOR"],
+    "elevation": ["立面", "正立面", "背立面", "侧立面", "南立面", "北立面", "东立面", "西立面", "ELEVATION", "ELEV"],
+    "section": ["剖面", "剖视", "大样", "详图", "SECTION", "SECT", "DETAIL"]
+  },
+  "layer_category_hints": {
+    "wall": ["WALL", "墙", "A-WALL", "Q-WALL"],
+    "column": ["COL", "柱", "A-COLS", "S-COLS"],
+    "beam": ["BEAM", "梁", "S-BEAM"],
+    "door": ["DOOR", "门", "A-DOOR"],
+    "window": ["WIN", "窗", "A-GLAZ", "A-WIND"],
+    "axis": ["AXIS", "GRID", "轴", "DOTE", "A-GRID"],
+    "dimension": ["DIM", "标注", "尺寸", "A-DIMS"],
+    "text": ["TEXT", "NOTE", "文字", "标注", "PUB_TEXT"],
+    "roof": ["ROOF", "屋顶", "屋面"],
+    "stair": ["STAIR", "楼梯", "A-STAIR"]
+  },
+  "oda_search_paths": [
+    "C:\\Program Files\\ODA\\ODAFileConverter\\ODAFileConverter.exe",
+    "C:\\Program Files (x86)\\ODA\\ODAFileConverter\\ODAFileConverter.exe"
+  ]
+}

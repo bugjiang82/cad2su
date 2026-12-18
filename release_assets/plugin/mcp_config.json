@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cad2su": {
+      "command": "uv",
+      "args": ["--directory", "<INSTALL_DIR>/app", "run", "cad2su-mcp"],
+      "env": {
+        "CAD2SU_WORKSPACE": "<INSTALL_DIR>"
+      }
+    }
+  }
+}
